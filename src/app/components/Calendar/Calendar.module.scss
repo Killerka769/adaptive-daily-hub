@@ -1,0 +1,68 @@
+.wrap { display: flex; flex-direction: column; gap: 12px; }
+.week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+
+.day {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 8px 0; border-radius: 8px; background: var(--surface-2); font-size: 12px;
+  transition: background 0.15s;
+  &:hover { background: var(--border); }
+}
+
+.active { background: #4f8cff; color: #fff; }
+.dayLabel { font-size: 10px; color: var(--text-dim); }
+.active .dayLabel { color: rgba(255,255,255,0.8); }
+.dayNum { font-weight: 600; font-size: 13px; }
+.form { display: flex; gap: 6px; }
+
+.input {
+  flex: 1; min-width: 0; padding: 8px 10px; border-radius: 8px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text); font-size: 13px;
+  &:focus { outline: none; border-color: #4f8cff; }
+}
+
+.select {
+  padding: 8px; border-radius: 8px; background: var(--surface-2);
+  border: 1px solid var(--border); color: var(--text); font-size: 12px; cursor: pointer;
+}
+
+.addBtn {
+  width: 36px; border-radius: 8px; background: #4f8cff; color: #fff;
+  font-size: 18px; font-weight: 600;
+  &:hover { opacity: 0.9; }
+}
+
+.demoBtn {
+  padding: 8px 10px; border-radius: 8px;
+  background: rgba(79, 140, 255, 0.15); border: 1px solid rgba(79, 140, 255, 0.4);
+  color: #4f8cff; font-size: 12px;
+  &:hover { background: rgba(79, 140, 255, 0.25); }
+}
+
+.list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+
+.emptyState {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  padding: 30px 20px; text-align: center; color: var(--text-dim);
+}
+
+.emptyIcon { font-size: 28px; }
+.emptyHint { font-size: 11px; opacity: 0.7; }
+
+.habit {
+  display: flex; align-items: center; gap: 8px;
+  padding: 8px 10px; background: var(--surface-2); border-radius: 8px;
+}
+
+.done .habitTitle { text-decoration: line-through; color: var(--text-dim); }
+.habitTitle { flex: 1; font-size: 13px; }
+.tag { font-size: 10px; padding: 2px 8px; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+
+.tagAI { background: rgba(124, 92, 255, 0.15); color: #7c5cff; border: 1px solid rgba(124, 92, 255, 0.4); }
+.tagFrontend { background: rgba(79, 140, 255, 0.15); color: #4f8cff; border: 1px solid rgba(79, 140, 255, 0.4); }
+.tagHealth { background: rgba(61, 220, 132, 0.15); color: #3ddc84; border: 1px solid rgba(61, 220, 132, 0.4); }
+.tagCareer { background: rgba(255, 176, 32, 0.15); color: #ffb020; border: 1px solid rgba(255, 176, 32, 0.4); }
+
+.del {
+  color: var(--text-dim); font-size: 16px; padding: 0 4px;
+  &:hover { color: #ff5c5c; }
+}

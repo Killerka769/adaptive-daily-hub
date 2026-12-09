@@ -1,0 +1,65 @@
+.feed { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+.emptyState {
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  padding: 40px 20px; text-align: center; color: var(--text-dim);
+}
+
+.emptyIcon { font-size: 32px; }
+.emptyHint { font-size: 12px; opacity: 0.7; }
+
+.card {
+  background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+  transition: border-color 0.15s, opacity 0.3s;
+  &:hover { border-color: #4f8cff; }
+}
+
+.read { opacity: 0.55; }
+
+.cardHead { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.tag { font-size: 10px; padding: 2px 8px; border-radius: 999px; font-weight: 500; }
+
+.tagAI { background: rgba(124, 92, 255, 0.15); color: #7c5cff; border: 1px solid rgba(124, 92, 255, 0.4); }
+.tagFrontend { background: rgba(79, 140, 255, 0.15); color: #4f8cff; border: 1px solid rgba(79, 140, 255, 0.4); }
+.tagHealth { background: rgba(61, 220, 132, 0.15); color: #3ddc84; border: 1px solid rgba(61, 220, 132, 0.4); }
+.tagCareer { background: rgba(255, 176, 32, 0.15); color: #ffb020; border: 1px solid rgba(255, 176, 32, 0.4); }
+
+.badge {
+  font-size: 10px; padding: 2px 8px; border-radius: 999px;
+  background: rgba(79, 140, 255, 0.15); color: #4f8cff; white-space: nowrap;
+}
+
+.titleLink { text-decoration: none; color: inherit; display: block; &:hover .title { color: #4f8cff; } }
+.title { font-size: 15px; font-weight: 600; margin-bottom: 4px; }
+.desc { font-size: 12px; color: var(--text-dim); margin-bottom: 8px; }
+.meta { font-size: 11px; color: var(--text-dim); display: flex; gap: 6px; margin-bottom: 10px; }
+.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.btn {
+  font-size: 12px; padding: 6px 12px; border-radius: 8px;
+  background: var(--surface); border: 1px solid var(--border); transition: 0.15s;
+  &:hover { background: var(--border); }
+}
+
+.like { color: #3ddc84; border-color: rgba(61, 220, 132, 0.4); }
+.hide { color: #ff5c5c; border-color: rgba(255, 92, 92, 0.4); }
+
+.liked {
+  background: rgba(61, 220, 132, 0.15);
+  border-color: #3ddc84;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fadeIn {
+  animation: fadeIn 0.4s ease both;
+}

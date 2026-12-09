@@ -1,0 +1,23 @@
+$bg: #0f1115;
+$surface: #1a1d24;
+$surface-2: #232730;
+$border: #2e333d;
+$text: #e6e8ec;
+$text-dim: #9aa0aa;
+$accent: #4f8cff;
+$success: #3ddc84;
+$danger: #ff5c5c;
+
+$tag-ai: #7c5cff;
+$tag-frontend: #4f8cff;
+$tag-health: #3ddc84;
+$tag-career: #ffb020;
+
+$radius: 12px;
+$gap: 16px;
+
+@mixin tag-color($color) {
+  background: rgba($color, 0.15);
+  color: $color;
+  border: 1px solid rgba($color, 0.4);
+}

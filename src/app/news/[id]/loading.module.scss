@@ -1,0 +1,71 @@
+.page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 16px;
+    min-height: 100vh;
+  }
+  
+  .back {
+    width: 120px;
+    height: 16px;
+    background: var(--surface-2);
+    border-radius: 4px;
+    margin-bottom: 24px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  .article {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+  }
+  
+  .skeletonTag {
+    width: 60px;
+    height: 20px;
+    background: var(--surface-2);
+    border-radius: 999px;
+    margin-bottom: 16px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  .skeletonTitle {
+    height: 32px;
+    background: var(--surface-2);
+    border-radius: 6px;
+    margin-bottom: 12px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  .skeletonMeta {
+    height: 16px;
+    width: 40%;
+    background: var(--surface-2);
+    border-radius: 4px;
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  .skeletonLine {
+    height: 18px;
+    background: var(--surface-2);
+    border-radius: 4px;
+    margin-bottom: 12px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  .skeletonLineShort {
+    height: 18px;
+    width: 60%;
+    background: var(--surface-2);
+    border-radius: 4px;
+    animation: shimmer 1.5s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+  }
